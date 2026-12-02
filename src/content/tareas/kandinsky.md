@@ -3,7 +3,7 @@ titulo: "Kandinsky: punto línea y plano"
 descripcion: "Realiza un obra abstracta al estilo de Kandinsky, utilizando como principales elementos el punto, la línea y el plano."
 asignatura: "epva-ii"
 fecha: 2026-02-22
-tecnica: ""
+tecnica: "Dibujo"
 etiquetas: ["Punto, línea y plano", "Arte abstracto"]
 artistas: ["Kandinsky"]
 imagenPortada: "../../assets/kandinsky/kandinsky-portada.jpg"
