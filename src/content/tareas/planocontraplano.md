@@ -7,7 +7,7 @@ fecha: 2026-03-01
 tecnica: "Vídeo"
 artistas: []
 tematicas: []
-etiquetas: ["Lenguaje Audiovisual", "Cine", "Plano/contraplano", "Montaje"]
+etiquetas: ["Lenguaje Audiovisual", "Cine", "PlanoContraplano", "Montaje"]
 imagenPortada: "../../assets/plano-contraplano/portada-plano-contraplano.png"
 presentacion: "https://docs.google.com/presentation/d/e/2PACX-1vS2D-mYD8xAJrHwn8qAW2eqUrihuUrAwVpW_Nr560ek6w9C8mMXsVhTEpQxOmyHkwiJrUqT9qiZthm3/pubembed?start=false&loop=false&delayms=3000"
 pdfAdjunto: ""
